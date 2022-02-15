@@ -1,0 +1,1 @@
+Ser una empresa líder en la planeación de proyectos de software de última generación, siendo reconocidos a nivel nacional por la calidad de cada uno de nuestros proyectos siempre tomando en cuenta las necesidades de nuestros clientes.
