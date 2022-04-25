@@ -10,6 +10,6 @@ Se seleccionó el patrón de diseño React Hooks ya que al utilizar los Hooks qu
 - Template method pattern
 >
 Fácil integración con Django y con el modelado de clases de apis.
-- Composite
->
-Este patrón es útil para no repetir clases y tener una mejor estructura de las mismas en el proyecto, de esta manera el código puede ser reutilizado para evitar antipatrones en el diseño.
+- Chain of Responsibility
+- Command
+- Mediator
