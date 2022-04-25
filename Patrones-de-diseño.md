@@ -13,3 +13,4 @@ Fácil integración con Django y con el modelado de clases de apis.
 - Chain of Responsibility
 - Command
 - Mediator
+- Observer
