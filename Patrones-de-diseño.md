@@ -11,6 +11,7 @@ Se seleccionó el patrón de diseño React Hooks ya que al utilizar los Hooks qu
 
 Este patrón es comúnmente usado en frameworks de Python y consiste en establecer partes de un algoritmo en una clase de base y sobreescribir los pasos en las subclases sin cambiar la estructura en conjunto.
 - Composite
+
 Este patrón de diseño es útil para componer objetos en estructuras de árbol. Por lo que facilita la integración de componentes y reutilización de los mismos, de esta manera se tiene un mejor entendimiento del sistema.
 - Chain of Responsibility
 - Command
